@@ -1,8 +1,7 @@
 # Hệ thống quản lý hóa đơn Rikkei Coffee
 class CoffeeOrder:
     # Thuộc tính của lớp (Class Attribute)
-    # đây là thuộc tính của class nên nó chi sẻ cho nhiều ob
-    # có thể tạo nhiều class atribute
+
     vat_rate = 0.10  # Mặc định thuế VAT là 10%
 
     def __init__(self, table_number):
